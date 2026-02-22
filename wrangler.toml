@@ -1,0 +1,22 @@
+name = "projeto-solar-mvp"
+main = "src/server/worker.ts"
+compatibility_date = "2026-02-21"
+
+[assets]
+directory = "./dist/client"
+binding = "ASSETS"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "solar_projects_db"
+database_id = "2cf2c641-e7f4-48ae-9245-0ebe39f239c8"
+migrations_dir = "migrations"
+
+[[r2_buckets]]
+binding = "R2"
+bucket_name = "solar-projects-files"
+preview_bucket_name = "solar-projects-files-preview"
+
+[vars]
+DEFAULT_ORG_ID = "org_default"
+MAX_UPLOAD_SIZE_MB = "25"

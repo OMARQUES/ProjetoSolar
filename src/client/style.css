@@ -1,0 +1,100 @@
+@import url("https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: 210 40% 99%;
+  --foreground: 220 32% 14%;
+  --card: 0 0% 100%;
+  --card-foreground: 220 32% 14%;
+  --primary: 217 72% 38%;
+  --primary-foreground: 0 0% 100%;
+  --secondary: 212 35% 95%;
+  --secondary-foreground: 222 28% 18%;
+  --muted: 210 28% 94%;
+  --muted-foreground: 215 16% 40%;
+  --border: 214 28% 88%;
+  --input: 214 28% 88%;
+  --ring: 217 72% 38%;
+  --warning: 34 94% 44%;
+  --destructive: 0 84% 60%;
+  --destructive-foreground: 0 0% 100%;
+  --success: 142 71% 35%;
+
+  color: hsl(var(--foreground));
+  background: radial-gradient(circle at 0% 0%, #eef7ff 0%, #f8fbff 37%, #eef2f8 100%);
+  font-family: 'Manrope', sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#app {
+  min-height: 100%;
+}
+
+html,
+body {
+  overflow-x: hidden;
+}
+
+body {
+  margin: 0;
+  color: hsl(var(--foreground));
+}
+
+h1,
+h2,
+h3,
+h4 {
+  font-family: 'Space Grotesk', 'Manrope', sans-serif;
+}
+
+@layer components {
+  .page-enter {
+    animation: page-enter 0.28s ease-out;
+  }
+
+  .stagger-item {
+    animation: fade-up 0.35s ease-out;
+  }
+}
+
+@keyframes page-enter {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.input-base {
+  @apply flex h-10 w-full rounded-md border border-input bg-background px-3 py-2 text-sm text-foreground shadow-xs transition placeholder:text-muted-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring disabled:cursor-not-allowed disabled:opacity-50;
+}
+
+.button-primary {
+  @apply inline-flex h-10 items-center justify-center rounded-md bg-primary px-4 py-2 text-sm font-semibold text-primary-foreground transition hover:bg-primary/90 disabled:pointer-events-none disabled:opacity-50;
+}
+
+.button-secondary {
+  @apply inline-flex h-10 items-center justify-center rounded-md border border-border bg-background px-4 py-2 text-sm font-semibold text-foreground transition hover:bg-muted disabled:pointer-events-none disabled:opacity-50;
+}

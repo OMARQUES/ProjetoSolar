@@ -1,0 +1,30 @@
+node_modules
+dist
+.wrangler
+.dev.vars
+coverage
+
+# editor
+.vscode
+.idea
+
+# logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# arquivos de exemplo locais (raiz do projeto)
+/.tmp_Formulario_Unico_Campos.xlsx
+/~$Formulario_Unico_Campos.xlsx
+/Formulario_Unico_Campos.xlsx
+/1ad23ab6-4d01-41f9-a17e-1e81f06fccc1.jpg
+/4cd48143-c1b9-4879-b600-67b5a8156d6b.jpg
+/4d3f1281-6ff4-453b-8c61-c723093ea335.jpg
+/749c37c3-d379-4d8c-aeb6-efe86e37f054.jpg
+/a3b97058-5bf0-4c49-9455-d27a9ba804b8.jpg
+/RG.png
+/CFT2605468762.W96W4.pdf
+/SUN-8K-G02.pdf
+/procuracao JOEL.pdf
+/unifilar JOEL MARCELO STORTI.pdf
+/Homologação/
